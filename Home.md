@@ -15,3 +15,7 @@ WIRING OF ONLY BUZZER AND SENSOR
 
 ![](https://github.com/STJRush/CS5th_G5/raw/master/flowchart.PNG)
 FLOWCHART WITHOUT LED
+
+![](https://github.com/STJRush/CS5th_G5/raw/master/IMG_1086.JPG)
+
+![](https://github.com/STJRush/CS5th_G5/raw/master/IMG_1085.JPG)
