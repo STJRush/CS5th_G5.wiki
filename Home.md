@@ -1,8 +1,17 @@
+Group Members : Oskar , Sean , Michael
+
+Firstly we made a code that turned on an LED. To do this we wired the LED to output 5 on the BCM. We then included a sleep to keep it on for 2 seconds. 
+Secondly we made a code for the sensor. We used a while true and an if , elif. If the IR sensor =1 it printed "theres something in my way". Elif the senor =0 it printed "theres nothing in my way". We soon found out these were backwards so we swapped the 1 and the 0. 
+Thirdly we created a buzzer code , this code turned on the buzzer for 9 seconds.
+Finally we used all these codes and merged them into 1 large code. This code made the buzzer go off if there was nothing in the sensors way (the LED stayed off). If there was something in the sensors way the LED turned on and buzzr stayed off.
+
+Here are some photos:
+
 ![](https://github.com/STJRush/CS5th_G5/raw/master/IMG-2125.JPG)
-code
+CODE WITHOUT LED
 
 ![](https://github.com/STJRush/CS5th_G5/raw/master/IMG-2123.JPG)
-wiring
+WIRING OF ONLY BUZZER AND SENSOR
 
 ![](https://github.com/STJRush/CS5th_G5/raw/master/flowchart.PNG)
-flowchart
+FLOWCHART WITHOUT LED
