@@ -21,3 +21,6 @@ WIRING OF BUZZER , LED AND SENSOR
 
 ![](https://github.com/STJRush/CS5th_G5/raw/master/IMG_1085.JPG)
 CODE WITH LED , BUZZER AND SENSOR
+
+![](https://github.com/STJRush/CS5th_G5/raw/master/FLOWCHART%202.0.PNG)
+FLOWCHART WITH BUZZER , LED AND SENSOR
