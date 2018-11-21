@@ -5,6 +5,8 @@ Secondly we made a code for the sensor. We used a while true and an if , elif. I
 Thirdly we created a buzzer code , this code turned on the buzzer for 9 seconds.
 Finally we used all these codes and merged them into 1 large code. This code made the buzzer go off if there was nothing in the sensors way (the LED turned on). If there was something in the sensors way the LED stayed off and buzzer stayed off.
 
+We planned on having the LED on if the item is still there but this wasnt convenient as since the code was in a loop we had to use CTRL+C to exit the loop. The problem was that if the object was still there the LED would be on and if we used CTRL+C to exit the loop, the LED would stay on. While if the object was taken away the buzzer would turn on and when we used CTRL+C the buzzer would stay on.
+
 Here are some photos:
 
 ![](https://github.com/STJRush/CS5th_G5/raw/master/IMG-2125.JPG)
