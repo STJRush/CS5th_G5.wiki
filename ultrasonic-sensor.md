@@ -2,4 +2,5 @@ We started off by watching a video on how to set up the sensor to measure distan
 ![](https://github.com/STJRush/CS5th_G5/raw/master/IMG-2210.JPG)
 this is our code
 
-https://github.com/STJRush/CS5th_G5/raw/master/IMG-2212%20(1).JPG
+![](https://github.com/STJRush/CS5th_G5/raw/master/IMG-2212%20(1).JPG)
+*THIS IS THE WIRING*
